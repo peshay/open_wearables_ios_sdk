@@ -1044,7 +1044,7 @@ extension OpenWearablesHealthSDK {
             "title": NSNull(),
             "notes": NSNull(),
             "values": stats,
-            "segments": NSNull(),
+            "segments": StrengthSets.segments(of: w, dateFormatter: dateFormatter),
             "laps": _buildWorkoutLaps(w, dateFormatter: dateFormatter),
             "route": _buildWorkoutRoute(route, dateFormatter: dateFormatter),
             "samples": NSNull(),
